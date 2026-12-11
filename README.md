@@ -15,6 +15,8 @@ drag-and-drop modulation and an effects rack made for jungle, drum & bass, dub a
 
 ## Download
 
+**Latest release:** [KUTZ 0.2.0-beta](https://github.com/Antik79/kutz-releases/releases/tag/v0.2.0-beta) (2026-12-11)
+
 Get the latest version from the **[Releases page](https://github.com/Antik79/kutz-releases/releases)**:
 
 | System | File |
