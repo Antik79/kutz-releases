@@ -22,13 +22,17 @@ drag-and-drop modulation and an effects rack made for jungle, drum & bass, dub a
 - **Modulation:** two LFOs, four macros and a 16-slot matrix; drag a source onto any knob.
 - **Effects:** Crush, Tape, Dub delay, Spring and Glue, in the order you choose, then Drive, a soft clipper and
   the output level.
+- **Kits:** save the whole instrument, sample included, as a `.kutz` file and open it in any KUTZ.
+- **Groove MIDI export:** drag the sliced loop into your DAW as a MIDI clip, one note per slice, or save it as a
+  `.mid` file.
+- **MIDI learn:** right-click a knob, fader or switch and move a controller to link them.
 - **Your project keeps everything:** the sample and the resampled slices are saved inside it, so it still sounds
   the same on another computer.
 - **Themes:** Monkey Business (the painted jungle), FirstKlaas and Crimson.
 
 ## Download
 
-**Latest release:** [KUTZ 0.2.0-beta](https://github.com/Antik79/kutz-releases/releases/tag/v0.2.0-beta) (2026-12-11)
+**Latest release:** [KUTZ 0.3.0-beta](https://github.com/Antik79/kutz-releases/releases/tag/v0.3.0-beta) (2026-12-12)
 
 Get the latest version from the **[Releases page](https://github.com/Antik79/kutz-releases/releases)**. Pick
 the installer for your system:
